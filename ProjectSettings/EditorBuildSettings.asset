@@ -9,5 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: ea890d9bbc629af4798e08c5653455d4, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.renderstreaming.settings: {fileID: 11400000, guid: f4b8fb147981b7b49bf7e8fee32a8931, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: e28af0220738d1048b0742e84aabe999, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 2d35546308c64fc489a8341504065e5a, type: 2}
   m_UseUCBPForAssetBundles: 0
